@@ -262,5 +262,22 @@
     "bytes": 5102572
    }
   ]
+ },
+ {
+  "id": "ae-2026-12-02",
+  "date": "2026-12-02",
+  "holiday": "National Day",
+  "country": "🇦🇪 UAE",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/ae-2026-12-02-en.png",
+    "thumb": "thumbs/ae-2026-12-02-en.jpg",
+    "file": "7G UAE National Day EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 4880785
+   }
+  ]
  }
 ]
