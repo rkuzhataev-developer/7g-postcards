@@ -279,5 +279,39 @@
     "bytes": 4880785
    }
   ]
+ },
+ {
+  "id": "bd-2026-12-16",
+  "date": "2026-12-16",
+  "holiday": "Victory Day",
+  "country": "🇧🇩 Bangladesh",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/bd-2026-12-16-en.png",
+    "thumb": "thumbs/bd-2026-12-16-en.jpg",
+    "file": "7G Bangladesh Victory Day EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 4916629
+   }
+  ]
+ },
+ {
+  "id": "bh-2026-12-16",
+  "date": "2026-12-16",
+  "holiday": "National Day",
+  "country": "🇧🇭 Bahrain",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/bh-2026-12-16-en.png",
+    "thumb": "thumbs/bh-2026-12-16-en.jpg",
+    "file": "7G Bahrain National Day EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 4755963
+   }
+  ]
  }
 ]
