@@ -330,5 +330,39 @@
     "bytes": 5610699
    }
   ]
+ },
+ {
+  "id": "kr-2026-12-25",
+  "date": "2026-12-25",
+  "holiday": "Christmas",
+  "country": "🇰🇷 South Korea",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/kr-2026-12-25-en.png",
+    "thumb": "thumbs/kr-2026-12-25-en.jpg",
+    "file": "7G South Korea Christmas EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5966147
+   }
+  ]
+ },
+ {
+  "id": "ph-2026-12-25",
+  "date": "2026-12-25",
+  "holiday": "Christmas",
+  "country": "🇵🇭 Philippines",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/ph-2026-12-25-en.png",
+    "thumb": "thumbs/ph-2026-12-25-en.jpg",
+    "file": "7G Philippines Christmas EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5966147
+   }
+  ]
  }
 ]
