@@ -364,5 +364,31 @@
     "bytes": 5966147
    }
   ]
+ },
+ {
+  "id": "all-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🌍 Worldwide",
+  "images": [
+   {
+    "lang": "RU",
+    "src": "cards/all-2027-01-01-ru.png",
+    "thumb": "thumbs/all-2027-01-01-ru.jpg",
+    "file": "7G New Year RU.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5997108
+   },
+   {
+    "lang": "EN",
+    "src": "cards/all-2027-01-01-en.png",
+    "thumb": "thumbs/all-2027-01-01-en.jpg",
+    "file": "7G New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 6030290
+   }
+  ]
  }
 ]
