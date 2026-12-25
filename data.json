@@ -364,5 +364,396 @@
     "bytes": 5966147
    }
   ]
+ },
+ {
+  "id": "ae-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇦🇪 UAE",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/ae-2027-01-01-en.png",
+    "thumb": "thumbs/ae-2027-01-01-en.jpg",
+    "file": "7G UAE New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "am-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇦🇲 Armenia",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/am-2027-01-01-en.png",
+    "thumb": "thumbs/am-2027-01-01-en.jpg",
+    "file": "7G Armenia New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "az-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇦🇿 Azerbaijan",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/az-2027-01-01-en.png",
+    "thumb": "thumbs/az-2027-01-01-en.jpg",
+    "file": "7G Azerbaijan New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "bd-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇧🇩 Bangladesh",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/bd-2027-01-01-en.png",
+    "thumb": "thumbs/bd-2027-01-01-en.jpg",
+    "file": "7G Bangladesh New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "bh-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇧🇭 Bahrain",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/bh-2027-01-01-en.png",
+    "thumb": "thumbs/bh-2027-01-01-en.jpg",
+    "file": "7G Bahrain New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "dz-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇩🇿 Algeria",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/dz-2027-01-01-en.png",
+    "thumb": "thumbs/dz-2027-01-01-en.jpg",
+    "file": "7G Algeria New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "id-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇮🇩 Indonesia",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/id-2027-01-01-en.png",
+    "thumb": "thumbs/id-2027-01-01-en.jpg",
+    "file": "7G Indonesia New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "in-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇮🇳 India",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/in-2027-01-01-en.png",
+    "thumb": "thumbs/in-2027-01-01-en.jpg",
+    "file": "7G India New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "iq-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇮🇶 Iraq",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/iq-2027-01-01-en.png",
+    "thumb": "thumbs/iq-2027-01-01-en.jpg",
+    "file": "7G Iraq New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "jo-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇯🇴 Jordan",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/jo-2027-01-01-en.png",
+    "thumb": "thumbs/jo-2027-01-01-en.jpg",
+    "file": "7G Jordan New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "kg-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇰🇬 Kyrgyzstan",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/kg-2027-01-01-en.png",
+    "thumb": "thumbs/kg-2027-01-01-en.jpg",
+    "file": "7G Kyrgyzstan New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "kr-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇰🇷 South Korea",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/kr-2027-01-01-en.png",
+    "thumb": "thumbs/kr-2027-01-01-en.jpg",
+    "file": "7G South Korea New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "kw-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇰🇼 Kuwait",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/kw-2027-01-01-en.png",
+    "thumb": "thumbs/kw-2027-01-01-en.jpg",
+    "file": "7G Kuwait New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "ma-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇲🇦 Morocco",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/ma-2027-01-01-en.png",
+    "thumb": "thumbs/ma-2027-01-01-en.jpg",
+    "file": "7G Morocco New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "mn-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇲🇳 Mongolia",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/mn-2027-01-01-en.png",
+    "thumb": "thumbs/mn-2027-01-01-en.jpg",
+    "file": "7G Mongolia New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "my-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇲🇾 Malaysia",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/my-2027-01-01-en.png",
+    "thumb": "thumbs/my-2027-01-01-en.jpg",
+    "file": "7G Malaysia New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "ph-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇵🇭 Philippines",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/ph-2027-01-01-en.png",
+    "thumb": "thumbs/ph-2027-01-01-en.jpg",
+    "file": "7G Philippines New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "tj-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇹🇯 Tajikistan",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/tj-2027-01-01-en.png",
+    "thumb": "thumbs/tj-2027-01-01-en.jpg",
+    "file": "7G Tajikistan New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "tm-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇹🇲 Turkmenistan",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/tm-2027-01-01-en.png",
+    "thumb": "thumbs/tm-2027-01-01-en.jpg",
+    "file": "7G Turkmenistan New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "tn-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇹🇳 Tunisia",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/tn-2027-01-01-en.png",
+    "thumb": "thumbs/tn-2027-01-01-en.jpg",
+    "file": "7G Tunisia New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "tr-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇹🇷 Turkey",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/tr-2027-01-01-en.png",
+    "thumb": "thumbs/tr-2027-01-01-en.jpg",
+    "file": "7G Turkey New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "uz-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇺🇿 Uzbekistan",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/uz-2027-01-01-en.png",
+    "thumb": "thumbs/uz-2027-01-01-en.jpg",
+    "file": "7G Uzbekistan New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
+ },
+ {
+  "id": "vn-2027-01-01",
+  "date": "2027-01-01",
+  "holiday": "New Year",
+  "country": "🇻🇳 Vietnam",
+  "images": [
+   {
+    "lang": "EN",
+    "src": "cards/vn-2027-01-01-en.png",
+    "thumb": "thumbs/vn-2027-01-01-en.jpg",
+    "file": "7G Vietnam New Year EN.png",
+    "w": 2160,
+    "h": 2160,
+    "bytes": 5983991
+   }
+  ]
  }
 ]
